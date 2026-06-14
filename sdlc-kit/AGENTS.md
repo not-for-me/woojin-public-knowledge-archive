@@ -11,6 +11,7 @@ Use `@mention` (Claude) or subagent spawn + skill activate (Codex) to invoke dom
 | `sdlc-kit-kotlin-expert` | Kotlin | Idiomatic Kotlin, null safety, coroutines, sealed types |
 | `sdlc-kit-spring-expert` | Spring | DI patterns, configuration, testing, security |
 | `sdlc-kit-python-expert` | Python | Pythonic idioms, type hints, composition |
+| `sdlc-kit-effective-python` | Python (Effective Python) | 124-item checklist: Pythonic thinking, functions, classes, robustness, testing, concurrency, performance — per Effective Python 3rd Ed. |
 | `sdlc-kit-frontend-expert` | Frontend | Component architecture, state management, a11y, perf |
 | `sdlc-kit-tdd-expert` | TDD | RED-GREEN-REFACTOR cycle, testing strategy |
 | `sdlc-kit-database-expert` | 데이터 | Schema design, query optimization, migration |
